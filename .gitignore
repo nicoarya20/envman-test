@@ -29,6 +29,7 @@ src/frontend/routeTree.gen.ts
 
 # IntelliJ based IDEs
 .idea
+.mind
 
 # Finder (MacOS) folder config
 .DS_Store
